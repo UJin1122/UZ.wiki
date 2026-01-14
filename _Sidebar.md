@@ -1,10 +1,10 @@
 # [Home](Home)
 
-## [프로젝트 노션]()
+## [프로젝트 노션](https://www.notion.so/4-2e873873401a8088878ef204a1aa40c6)
 
 ## [개발 서버]()
 
-## [요구사항 명세 & 백로그](https://www.notion.so/2e619bd5021a808d8569cc27718b9da9?source=copy_link)
+## [요구사항 명세 & 백로그](https://www.notion.so/2e873873401a8012a6fffe79532e7370)
 
 ## [참고 링크](Link)
 
